@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CineBot — AI Movie Recommender</title>
+  <meta name="description" content="Chat with CineBot to discover perfect movies across Tamil, Hindi, Telugu, Malayalam, English, Korean and more — updated through 2026.">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,400&family=Outfit:wght@300;400;500;600;700&family=Italiana&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <div class="cine-bg"></div>
+  <div class="bokeh" id="bokeh"></div>
+
+  <!-- HEADER -->
+  <header class="chat-header">
+    <div class="ch-brand">
+      <div class="ch-avatar">
+        <span class="ch-av-letter">C</span>
+        <span class="ch-online"></span>
+      </div>
+      <div class="ch-info">
+        <div class="ch-name">CineBot</div>
+        <div class="ch-status">AI Movie Recommender · 12 Languages · 90+ Films</div>
+      </div>
+    </div>
+    <button class="ch-clear" onclick="clearChat()" title="Clear chat">New Chat</button>
+  </header>
+
+  <!-- CHAT WINDOW -->
+  <main class="chat-main" id="chatMain">
+    <div class="chat-feed" id="chatFeed"></div>
+  </main>
+
+  <!-- INPUT -->
+  <div class="chat-input-bar">
+    <div class="chips" id="chips"></div>
+    <div class="input-row">
+      <textarea id="msgInput" class="msg-input" placeholder="Ask me anything... e.g. Suggest a Tamil thriller" rows="1"
+        onkeydown="handleKey(event)" oninput="autoGrow(this)"></textarea>
+      <button class="send-btn" onclick="sendMsg()" aria-label="Send">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+      </button>
+    </div>
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

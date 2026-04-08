@@ -1,0 +1,6 @@
+{
+  "dependencies": {
+    "movie-art": "^3.0.1",
+    "string-similarity": "^4.0.4"
+  }
+}
